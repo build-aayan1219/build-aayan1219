@@ -1,105 +1,83 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Aayan Shaikh</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:273c75,100:0ea5e9&text=Aayan%20Shaikh&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%2FML%20Enthusiast%20%7C%20Builder&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Aayan Shaikh banner" />
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+thoughtful+software%2C+one+commit+at+a+time.;Exploring+AI%2C+NLP%2C+and+full-stack+development.;Turning+ideas+into+projects+that+people+can+use." alt="Animated introduction" />
+## 📌 About Me<em>
+- 👨‍💻 **Name:** Aayan Shaikh
+- 📍 **Location:** Pune, India 🇮🇳
+- 🎓 **Education:** VIT Pune — B.Tech CSE (2nd Year)
+- 💡 **Interests:** Generative AI, NLP, Data Analytics, Web & App Development
+</em>
 
-<a href="https://github.com/build-aayan1219"><img src="https://img.shields.io/badge/GitHub-build--aayan1219-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
-<img src="https://komarev.com/ghpvc/?username=build-aayan1219&color=0ea5e9&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
-
-</div>
-
-## 👋 About Me
-
-I'm **Aayan Shaikh**, a second-year **B.Tech CSE student at Vishwakarma Institute of Technology (VIT), Pune**. I enjoy turning ideas into practical software—from AI applications to web and mobile experiences—and learning the engineering behind them.
-
-- 🔭 **Working on:** AI/ML projects, full-stack applications, and mobile development.
-- 🧠 **Interested in:** Generative AI, NLP, data analytics, software engineering, and system design.
-- 🌱 **Learning:** Machine learning, backend engineering, and scalable application architecture.
-- 🧪 **Research:** Presented research on an AI-powered resume analyzer at WorldSUAS 2026; the paper was published on IEEE Xplore.
-- 🤝 **Open to:** Internships, hackathons, open source, research collaborations, and building ambitious ideas.
-- 📍 **Based in:** Pune, India 🇮🇳
-
-## 🛠️ Tech Stack
-
-**Programming Languages**
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,dart,html,css" alt="Python, Java, C, C++, JavaScript, TypeScript, Dart, HTML, CSS" />
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=build-aayan1219&theme=nightowl&hide_border=true&cache_seconds=86400" alt="build-aayan1219's GitHub Streak" width="49%" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=build-aayan1219&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=build-aayan1219&theme=github-dark&mode=dark" alt="Aayan_Shaikh's GitHub Trophies" />
 </p>
 
-**Frameworks & Development**
+## 🛠️ Languages & Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,flutter,tailwind,fastapi" alt="React, Node.js, Express, Flutter, Tailwind, FastAPI" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-<img src="https://img.shields.io/badge/JavaFX-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="JavaFX"/>
+> ## Programming Languages
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,js,dart,html,css" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azuresqldatabase/azuresqldatabase-original.svg" alt="SQL" width="48" height="48" />
 </p>
 
-**AI / ML / Data Science**
+> ## Frameworks & Development
 
-<p>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
-<img src="https://img.shields.io/badge/FAISS-Vector_Search-2563EB?style=for-the-badge" alt="FAISS"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,flutter" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/streamlit/streamlit-original.svg" alt="Streamlit" width="48" height="48" />
 </p>
 
-**Databases, Tools & Platforms**
+> ## AI / ML / Data Science
 
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase,sqlite,git,github,docker,linux,vscode,androidstudio,figma,arduino" alt="Databases and developer tools" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="48" height="48" />
+  <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Hugging Face" width="48" height="48" />
+  <img src="https://cdn.simpleicons.org/langchain" alt="LangChain" width="48" height="48" />
+  <img src="https://img.shields.io/badge/FAISS-Vector_Search-1877F2?style=for-the-badge" alt="FAISS" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
 </p>
 
-**Also explored:** REST APIs · Gemini API · Claude API · ESP32 / ESP8266 · IoT systems
+> ## Databases
 
-## 🚀 Featured Projects
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+</p>
 
-| Project | What it does | Core stack |
-|---|---|---|
-| 🏗️ **[Constropedia](https://github.com/build-aayan1219/constropedia)** | Construction learning Android app with articles, quizzes, and learning features. | Flutter · Dart · Firebase |
-| 🧠 **[ResumeAI](https://github.com/build-aayan1219/Resume-Analyzer)** | Resume analysis with ATS-oriented scoring, skill assessment, and actionable improvement feedback. | React · TypeScript · AI |
-| ✈️ **[AI Travel Planner](https://github.com/build-aayan1219/AI-Travel-Planner)** | AI-powered itineraries, group planning, budgets, and weather-aware travel assistance. | Python · Streamlit · APIs |
-| 🏨 **[HotelFlow](https://github.com/build-aayan1219/Hotel-Room-Booking-System)** | Hotel reservation and management system with JavaFX/console interfaces and payment integration. | Java · JavaFX · SQL |
-| 💬 **[AI Customer Service Chatbot](https://github.com/build-aayan1219/customer_service_chatbot_LLM)** | Knowledge-base chatbot using retrieval-augmented generation. | Python · Streamlit · RAG |
-| 👨‍💻 **[Collaborative Code Editor](https://github.com/build-aayan1219/collabrative-code_editor)** | Collaborative code editing with real-time communication. | React · Node.js · Socket.IO |
+> ## AI & API Technologies
 
-## 🏆 Research & Highlights
+<p align="center">
+  <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge" />
+</p>
 
-- 📄 **IEEE Xplore publication** — Research on an AI-powered resume analyzer, presented at WorldSUAS 2026.
-- 💻 **Hands-on project experience** — AI applications, web apps, mobile apps, and core software engineering projects.
-- 🎓 **VIT Pune** — B.Tech Computer Science Engineering, expected graduation **2029**.
-- 🌍 **Community & teamwork** — Active in student outreach, technical events, and collaborative projects.
+> ## IoT & Embedded Systems
 
-## 📈 GitHub Activity
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=arduino" />
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
+  <img src="https://img.shields.io/badge/ESP8266-000000?style=for-the-badge&logo=espressif&logoColor=white" />
+</p>
 
-<div align="center">
+> ## Tools & Platforms
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=build-aayan1219&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" width="70%"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,linux" />
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=build-aayan1219&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most-used GitHub languages" width="49%"/>
-
-</div>
-
-<details>
-<summary><b>💡 A little more about what I enjoy building</b></summary>
-
-I love projects that combine **AI with usable interfaces**, where the results aren't just impressive demos but applications that solve a real problem. I also enjoy exploring data structures, backend systems, APIs, and developer tooling.
-
-</details>
-
----
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
 <div align="center">
-
-### 🤝 Let's build something meaningful.
-
-**Open to internships, collaboration, open source, and interesting engineering conversations.**
-
-<a href="https://github.com/build-aayan1219?tab=repositories"><img src="https://img.shields.io/badge/Explore_My_Projects-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects"/></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:273c75,100:0ea5e9&height=110&section=footer" width="100%" alt="Footer"/>
-
+  <!---->
 </div>
